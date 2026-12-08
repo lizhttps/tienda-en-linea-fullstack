@@ -6,9 +6,9 @@ Proyecto Final de Programación Web — Full Stack (API REST con Node.js, Expres
 
 | Persona | Área principal | Responsabilidades |
 | --- | --- | --- |
-| **Persona 1** (`[Nombre Persona 1]`) | Autenticación, usuarios y estructura base | Estructura MVC, `app.js`, modelo `Usuario`, registro/login con `bcryptjs` y JWT, middlewares (`verificarToken`, `verificarRol`), pantallas de login/registro, estilos base, navegación por rol, seed de usuarios y README. |
-| **Persona 2** (`[Nombre Persona 2]`) | Productos, catálogo y panel admin de productos | Modelo `Producto`, CRUD con subida de fotos (`multer`), búsqueda/filtro, catálogo, detalle de producto, admin de productos y seed de productos. |
-| **Persona 3** (`[Nombre Persona 3]`) | Carrito, pedidos y panel admin de pedidos | Modelo `Pedido`, cálculo de total en servidor, descuento de stock, historial de cliente, gestión de estados de pedidos, seed de pedidos, informe PDF y video. |
+| **Persona 1** (`Lizmary Maleno Vicente`) | Autenticación, usuarios y estructura base | Estructura MVC, `app.js`, modelo `Usuario`, registro/login con `bcryptjs` y JWT, middlewares (`verificarToken`, `verificarRol`), pantallas de login/registro, estilos base, navegación por rol, seed de usuarios y README. |
+| **Persona 2** (`·····`) | Productos, catálogo y panel admin de productos | Modelo `Producto`, CRUD con subida de fotos (`multer`), búsqueda/filtro, catálogo, detalle de producto, admin de productos y seed de productos. |
+| **Persona 3** (`......`) | Carrito, pedidos y panel admin de pedidos | Modelo `Pedido`, cálculo de total en servidor, descuento de stock, historial de cliente, gestión de estados de pedidos, seed de pedidos, informe PDF y video. |
 
 ## Requisitos previos
 
