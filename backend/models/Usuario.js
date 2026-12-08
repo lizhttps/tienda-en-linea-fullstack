@@ -28,4 +28,12 @@ const usuarioSchema = new mongoose.Schema({
   }
 })
 
+// Nunca devolver el hash de la contraseña al serializar a JSON
+usuarioSchema.methods.toJSON = function () {
+  const usuario = this.toObject()
+  delete usuario.password
+  delete usuario.__v
+  return usuario
+}
+
 module.exports = mongoose.model('Usuario', usuarioSchema)
