@@ -42,9 +42,25 @@
         </div>
       </div>
 
-      <!-- TODO (Persona 2): Integrar aquí el buscador, filtro por categoría y listado de tarjetas de productos -->
+      <div id="catalogo-alerta" class="alert hidden" role="alert"></div>
+
+      <section class="filtros-bar" aria-label="Filtros de productos">
+        <input
+          type="search"
+          id="input-buscar"
+          class="form-control"
+          placeholder="Buscar producto por nombre..."
+        >
+        <select id="filtro-categoria" class="form-control">
+          <option value="">Todas las categorías</option>
+        </select>
+        <button type="button" id="btn-limpiar-filtros" class="btn btn-outline">
+          Limpiar
+        </button>
+      </section>
+
       <section id="catalogo-contenedor" class="empty-state">
-        <p>El catálogo de productos se mostrará aquí una vez integrado el módulo de productos.</p>
+        <p>Cargando productos...</p>
       </section>
     </div>
   </main>
@@ -57,5 +73,6 @@
 
   <script src="js/api.js"></script>
   <script src="js/auth.js"></script>
+  <script src="js/catalogo.js"></script>
 </body>
 </html>

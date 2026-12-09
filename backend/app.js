@@ -20,7 +20,7 @@ app.get('/', (req, res) => {
 
 // Rutas (descomenta cada una cuando su archivo este listo)
 app.use('/auth', require('./routes/authRoutes'))
-// app.use('/productos', require('./routes/productoRoutes'))   // Persona 2
+app.use('/productos', require('./routes/productoRoutes'))   // Persona 2
 // app.use('/pedidos', require('./routes/pedidoRoutes'))       // Persona 3
 
 // Ruta no encontrada
