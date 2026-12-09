@@ -15,18 +15,6 @@ Proyecto Final de Programación Web — Full Stack (API REST con Node.js, Expres
 - **Node.js** (v18 o superior) y **npm**
 - **MongoDB** instalado localmente o una base de datos en **MongoDB Atlas**
 
-## Variables de entorno
-
-En la carpeta `backend/` crea un archivo `.env` tomando como plantilla `.env.example`:
-
-```env
-MONGODB_URI=mongodb://127.0.0.1:27017/tienda_online
-PORT=3000
-JWT_SECRET=tu_clave_secreta_segura
-```
-
-> **Importante:** nunca subas el archivo `.env` al repositorio.
-
 ## Instalación y ejecución local
 
 1. **Instalar dependencias del backend:**
@@ -61,15 +49,13 @@ Generadas automáticamente por `npm run seed`:
 | **Admin** | `admin@tienda.com` | `admin123` |
 | **Cliente** | `cliente@tienda.com` | `cliente123` |
 
-## Endpoints de autenticación (Persona 1)
+## Endpoints de autenticación 
 
 | Método | Ruta | Acceso | Descripción |
 | --- | --- | --- | --- |
 | `POST` | `/auth/registro` | Público | Registra un usuario con rol `cliente` y devuelve el token JWT. |
 | `POST` | `/auth/login` | Público | Inicia sesión con email y contraseña y devuelve el token JWT. |
 | `GET` | `/auth/perfil` | Protegido (`verificarToken`) | Devuelve los datos del usuario autenticado. |
-
-*(Persona 2 y Persona 3 documentarán aquí las rutas de `/productos` y `/pedidos` al integrarlas).*
 
 ## Estructura del proyecto
 
