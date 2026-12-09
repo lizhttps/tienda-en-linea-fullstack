@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TiendaTech — Panel de Administración</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pedidos.css">
 </head>
 <body>
   <header class="navbar">
@@ -38,7 +39,7 @@
       <div class="page-header">
         <div>
           <h1 class="page-title">Panel de Administración</h1>
-          <p class="page-subtitle">Gestiona el inventario de productos de la tienda.</p>
+          <p class="page-subtitle">Gestiona el inventario de productos y los pedidos de la tienda.</p>
         </div>
       </div>
 
@@ -117,7 +118,31 @@
         </div>
       </section>
 
-      <!-- TODO (Persona 3): Integrar aquí la sección de gestión de pedidos para el administrador -->
+      <section class="admin-seccion" id="seccion-pedidos">
+        <div class="card">
+          <h2>Pedidos de los clientes</h2>
+          <div id="pedidos-alerta" class="alert hidden" role="alert"></div>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Pedido</th>
+                  <th>Cliente</th>
+                  <th>Productos</th>
+                  <th>Total</th>
+                  <th>Estado</th>
+                  <th>Cambiar estado</th>
+                </tr>
+              </thead>
+              <tbody id="tabla-pedidos-body">
+                <tr>
+                  <td colspan="6" style="text-align: center; color: var(--text-muted);">Cargando pedidos...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -130,5 +155,6 @@
   <script src="js/api.js"></script>
   <script src="js/auth.js"></script>
   <script src="js/admin-productos.js"></script>
+  <script src="js/admin-pedidos.js"></script>
 </body>
 </html>
