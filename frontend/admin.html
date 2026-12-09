@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiendaTech — Panel de Administración</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand">TiendaTech</a>
+
+      <nav class="navbar-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Catálogo</a>
+        <a href="carrito.html" id="nav-carrito" class="nav-link">Carrito</a>
+        <a href="mis-pedidos.html" id="nav-mis-pedidos" class="nav-link hidden">Mis pedidos</a>
+        <a href="admin.html" id="nav-admin" class="nav-link active hidden">Panel Admin</a>
+      </nav>
+
+      <div id="nav-guest" class="navbar-auth">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <div id="nav-user" class="navbar-auth hidden">
+        <span class="user-pill">
+          <span id="nav-user-name"></span>
+          <span id="nav-user-rol" class="badge"></span>
+        </span>
+        <button type="button" id="btn-logout" class="btn btn-outline btn-sm">Cerrar sesión</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Panel de Administración</h1>
+          <p class="page-subtitle">Gestiona el inventario de productos de la tienda.</p>
+        </div>
+      </div>
+
+      <div id="admin-alerta" class="alert hidden" role="alert"></div>
+
+      <section class="admin-grid">
+        <div class="card">
+          <h2 id="form-producto-titulo" style="font-size: 1.2rem; margin-bottom: 1rem;">Nuevo producto</h2>
+
+          <form id="form-producto" novalidate>
+            <input type="hidden" id="producto-id">
+
+            <div class="form-group">
+              <label for="prod-nombre" class="form-label">Nombre</label>
+              <input type="text" id="prod-nombre" class="form-control" placeholder="Ej. Teclado inalámbrico" required>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-descripcion" class="form-label">Descripción</label>
+              <textarea id="prod-descripcion" class="form-control" rows="3" placeholder="Detalles del producto" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-precio" class="form-label">Precio (RD$)</label>
+              <input type="number" id="prod-precio" class="form-control" step="0.01" min="0.01" placeholder="1500.00" required>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-categoria" class="form-label">Categoría</label>
+              <input type="text" id="prod-categoria" class="form-control" placeholder="Ej. accesorios, audio, monitores" required>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-stock" class="form-label">Stock disponible</label>
+              <input type="number" id="prod-stock" class="form-control" step="1" min="0" placeholder="10" required>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-imagen" class="form-label" id="label-prod-imagen">Foto del producto</label>
+              <input type="file" id="prod-imagen" class="form-control" accept="image/jpeg,image/png,image/webp,image/gif">
+              <p class="field-error" id="ayuda-imagen" style="color: var(--text-muted);"></p>
+            </div>
+
+            <div style="display: flex; gap: 0.5rem;">
+              <button type="submit" id="btn-guardar-producto" class="btn btn-primary" style="flex: 1;">
+                Crear producto
+              </button>
+              <button type="button" id="btn-cancelar-edicion" class="btn btn-outline hidden">
+                Cancelar
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2 style="font-size: 1.2rem; margin-bottom: 1rem;">Productos registrados</h2>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Foto</th>
+                  <th>Nombre</th>
+                  <th>Categoría</th>
+                  <th>Precio</th>
+                  <th>Stock</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="tabla-productos-body">
+                <tr>
+                  <td colspan="6" style="text-align: center; color: var(--text-muted);">Cargando productos...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TODO (Persona 3): Integrar aquí la sección de gestión de pedidos para el administrador -->
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>TiendaTech &copy; 2026 — Proyecto Final Programación Web</p>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/admin-productos.js"></script>
+</body>
+</html>
