@@ -1,0 +1,189 @@
+/* Estilos de Persona 3: carrito, mis pedidos y panel admin de pedidos.
+   Usa las variables de styles.css; va en un archivo aparte para no mezclarse con el resto. */
+
+/* ---------- Carrito ---------- */
+.carrito-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.carrito-producto {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.carrito-nombre {
+  font-weight: 600;
+}
+
+.carrito-input-cantidad {
+  width: 80px;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.carrito-input-cantidad:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.carrito-stock-info {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.carrito-resumen h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.carrito-resumen-fila {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  color: var(--text-muted);
+}
+
+.carrito-resumen-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.85rem 0 1rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.carrito-nota {
+  margin-top: 0.85rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Estados de pedido ---------- */
+.estado {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.estado-pendiente {
+  background-color: var(--warning-bg);
+  color: var(--warning);
+}
+
+.estado-procesando {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.estado-enviado {
+  background-color: #ede9fe;
+  color: #6d28d9;
+}
+
+.estado-entregado {
+  background-color: var(--success-bg);
+  color: var(--success);
+}
+
+.estado-cancelado {
+  background-color: var(--danger-bg);
+  color: var(--danger);
+}
+
+/* ---------- Mis pedidos ---------- */
+.pedidos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pedido-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.pedido-fecha {
+  font-weight: 600;
+}
+
+.pedido-codigo {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.pedido-items {
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+
+.pedido-items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+.pedido-total {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* ---------- Panel admin de pedidos ---------- */
+.admin-seccion {
+  margin-top: 2rem;
+}
+
+.admin-seccion h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.pedido-admin-productos {
+  list-style: none;
+  font-size: 0.85rem;
+}
+
+.pedido-admin-cliente small {
+  display: block;
+  color: var(--text-muted);
+}
+
+.select-estado {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background-color: var(--surface);
+}
+
+@media (max-width: 860px) {
+  .carrito-layout {
+    grid-template-columns: 1fr;
+  }
+}

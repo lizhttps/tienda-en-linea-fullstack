@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiendaTech — Carrito</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pedidos.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand">TiendaTech</a>
+
+      <nav class="navbar-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Catálogo</a>
+        <a href="carrito.html" id="nav-carrito" class="nav-link active">Carrito</a>
+        <a href="mis-pedidos.html" id="nav-mis-pedidos" class="nav-link hidden">Mis pedidos</a>
+        <a href="admin.html" id="nav-admin" class="nav-link hidden">Panel Admin</a>
+      </nav>
+
+      <div id="nav-guest" class="navbar-auth">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <div id="nav-user" class="navbar-auth hidden">
+        <span class="user-pill">
+          <span id="nav-user-name"></span>
+          <span id="nav-user-rol" class="badge"></span>
+        </span>
+        <button type="button" id="btn-logout" class="btn btn-outline btn-sm">Cerrar sesión</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Tu carrito</h1>
+          <p class="page-subtitle">Revisa tus productos, ajusta las cantidades y realiza tu pedido.</p>
+        </div>
+      </div>
+
+      <div id="carrito-alerta" class="alert hidden" role="alert"></div>
+
+      <div id="carrito-vacio" class="empty-state hidden">
+        <p>Tu carrito está vacío.</p>
+        <p style="margin-top: 1rem;"><a href="index.html" class="btn btn-primary">Ir al catálogo</a></p>
+      </div>
+
+      <section id="carrito-contenido" class="carrito-layout hidden">
+        <div class="card">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Precio</th>
+                  <th>Cantidad</th>
+                  <th>Subtotal</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="carrito-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="card carrito-resumen">
+          <h2>Resumen</h2>
+          <div class="carrito-resumen-fila">
+            <span>Productos</span>
+            <span id="resumen-unidades">0</span>
+          </div>
+          <div class="carrito-resumen-total">
+            <span>Total</span>
+            <span id="resumen-total">RD$ 0.00</span>
+          </div>
+          <button type="button" id="btn-realizar-pedido" class="btn btn-primary btn-block">Realizar pedido</button>
+          <button type="button" id="btn-vaciar" class="btn btn-outline btn-block" style="margin-top: 0.5rem;">Vaciar carrito</button>
+          <p class="carrito-nota">El total final se recalcula en el servidor con los precios actuales.</p>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>TiendaTech &copy; 2026 — Proyecto Final Programación Web</p>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/carrito.js"></script>
+</body>
+</html>

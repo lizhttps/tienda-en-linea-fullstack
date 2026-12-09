@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiendaTech — Mis pedidos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pedidos.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand">TiendaTech</a>
+
+      <nav class="navbar-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Catálogo</a>
+        <a href="carrito.html" id="nav-carrito" class="nav-link">Carrito</a>
+        <a href="mis-pedidos.html" id="nav-mis-pedidos" class="nav-link active hidden">Mis pedidos</a>
+        <a href="admin.html" id="nav-admin" class="nav-link hidden">Panel Admin</a>
+      </nav>
+
+      <div id="nav-guest" class="navbar-auth">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <div id="nav-user" class="navbar-auth hidden">
+        <span class="user-pill">
+          <span id="nav-user-name"></span>
+          <span id="nav-user-rol" class="badge"></span>
+        </span>
+        <button type="button" id="btn-logout" class="btn btn-outline btn-sm">Cerrar sesión</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Mis pedidos</h1>
+          <p class="page-subtitle">Consulta el historial y el estado de tus compras.</p>
+        </div>
+      </div>
+
+      <div id="pedidos-alerta" class="alert hidden" role="alert"></div>
+
+      <section id="pedidos-contenedor" class="empty-state">
+        <p>Cargando tus pedidos...</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>TiendaTech &copy; 2026 — Proyecto Final Programación Web</p>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/mis-pedidos.js"></script>
+</body>
+</html>

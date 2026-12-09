@@ -3,7 +3,7 @@ const mongoose = require('mongoose')
 const bcrypt = require('bcryptjs')
 const Usuario = require('./models/Usuario')
 const Producto = require('./models/Producto')
-// TODO (Persona 3): importar modelo Pedido -> const Pedido = require('./models/Pedido')
+const Pedido = require('./models/Pedido')
 
 const productos = [
   {
@@ -67,7 +67,7 @@ const sembrar = async () => {
     // Borrar datos anteriores para evitar duplicados al ejecutar el seed varias veces
     await Usuario.deleteMany({})
     await Producto.deleteMany({})
-    // TODO (Persona 3): await Pedido.deleteMany({})
+    await Pedido.deleteMany({})
 
     // Usuarios de prueba (Persona 1)
     const passwordAdmin = await bcrypt.hash('admin123', 10)
